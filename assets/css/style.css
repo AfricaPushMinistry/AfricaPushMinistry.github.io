@@ -279,3 +279,9 @@ h1 em, h2 em { color: var(--gold); font-family: Georgia, "Times New Roman", seri
   .project-grid { grid-template-columns: 1fr; gap: 18px; }
   .project-card-content { padding: 21px 20px 23px; }
 }
+
+/* Keep the full bamboo nursery area more visible in its portrait source photo */
+.project-card-image-bamboo {
+  aspect-ratio: 4 / 3;
+  object-position: center 18%;
+}
